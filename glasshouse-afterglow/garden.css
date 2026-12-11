@@ -103,6 +103,8 @@ body.shadow .twilight::before{background:
 /* Full-screen listening uses the same live canvas, transport and audio objects. */
 .field-head{display:flex;justify-content:space-between;gap:8px;align-items:center}
 .field-head .small{margin:0}#field-full{min-height:36px;border-color:var(--brand);font:.8rem var(--mono)}
+.field-cue{margin:4px 0 8px;color:var(--muted);font-size:.86rem;line-height:1.35}
+.viewer-expanded .field-cue{display:none}
 .viewer-only{display:none}
 .viewer-fallback-page{overflow:hidden}
 #listen.viewer-expanded{
