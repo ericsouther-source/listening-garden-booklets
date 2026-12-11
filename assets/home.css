@@ -27,3 +27,6 @@
  .home-note-grid .art-caption,.home-note-grid .art-future .art-caption{font-size:clamp(48px,17vw,68px)}
  .home-note-grid .entry-card .tag{font-size:10px}
 }
+
+/* Separate adjacent experiments without changing the release cards. */
+#experiments .music-feature+.music-feature{margin-top:40px;padding-top:40px;border-top:1px solid var(--line)}
