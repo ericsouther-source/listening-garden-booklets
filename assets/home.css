@@ -56,7 +56,8 @@
 .release-pair .pair-story .eyebrow{color:var(--sleeve-accent)}
 .release-pair .pair-deck{font-size:clamp(16px,2.1vw,23px);font-weight:800;color:var(--cream)}
 .release-pair .pair-buy{margin:13px 0 0;padding:10px 0 0;border-top:1px solid var(--line);display:flex;gap:6px;flex-wrap:wrap}
-.release-pair .pair-buy-title,.release-pair .pair-buy small{display:block;width:100%;color:var(--muted);font:.72rem/1.2 var(--mono)}
-.release-pair .pair-buy-pending{min-height:33px;padding:6px 7px;border:1px dashed var(--line);color:var(--muted);font:.75rem/1.2 var(--mono);box-sizing:border-box}
+.release-pair .pair-buy-title{display:block;width:100%;color:var(--muted);font:.72rem/1.2 var(--mono)}
+.release-pair .pair-buy-link{display:inline-flex;align-items:center;gap:.3em;min-height:44px;padding:6px 9px;border:1px solid var(--line);color:inherit;text-decoration:none;font:.75rem/1.2 var(--mono);box-sizing:border-box}
+.release-pair .pair-buy-link:hover,.release-pair .pair-buy-link:focus-visible{border-color:currentColor;text-decoration:underline}
 @media(max-width:650px){.release-pair .pair-sleeves{max-width:400px;margin-bottom:19px}.release-pair .pair-story h3{margin-bottom:8px}}
 @media(prefers-reduced-motion:reduce){.release-pair .pair-cover,.release-pair .pair-cover .pair-shadow{transition:none}}
