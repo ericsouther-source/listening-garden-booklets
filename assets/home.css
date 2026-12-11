@@ -34,3 +34,29 @@
 /* Each feature keeps its own cover and space in the release stack. */
 #releases .music-feature+.music-feature{margin-top:40px;padding-top:40px;border-top:1px solid var(--line)}
 .release-afterglow .feature-art img{object-fit:contain}
+
+/* One shared release, with an intentionally listener-driven change of light. */
+.release-pair{--sleeve-accent:#edc369;--pair-edge:#edc36988;align-items:start}
+.release-pair:has(#afterglow-art-shadow:checked){--sleeve-accent:#c6b3eb;--pair-edge:#c6b3eb94}
+.release-pair .pair-sleeves,.release-pair .pair-story{min-width:0}
+.release-pair .pair-cover{position:relative;display:block;aspect-ratio:1;margin:0;isolation:isolate;box-shadow:7px 7px 0 var(--pair-edge);transition:box-shadow .75s ease}
+.release-pair .pair-cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.release-pair .pair-cover .pair-light{opacity:1}
+.release-pair .pair-cover .pair-shadow{opacity:0;transition:opacity .85s ease}
+.release-pair:has(#afterglow-art-shadow:checked) .pair-shadow{opacity:1}
+.release-pair .pair-select{min-inline-size:0;border:0;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.release-pair .pair-select legend{font:.69rem var(--mono);color:var(--muted);padding:0 0 7px}
+.release-pair .pair-choice{position:relative;min-width:0}
+.release-pair .pair-choice input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.release-pair .pair-choice span{min-height:58px;box-sizing:border-box;display:flex;align-items:center;gap:7px;border:1px solid var(--line);padding:5px 6px;color:var(--cream);cursor:pointer}
+.release-pair .pair-choice span img{width:30px;height:30px;flex:0 0 30px;object-fit:contain}
+.release-pair .pair-choice b{min-width:0;overflow-wrap:anywhere;font:700 .79rem/1.16 var(--display)}
+.release-pair .pair-choice input:checked+span{border-color:var(--sleeve-accent);color:var(--sleeve-accent)}
+.release-pair .pair-choice input:focus-visible+span{outline:2px solid var(--sleeve-accent);outline-offset:2px}
+.release-pair .pair-story .eyebrow{color:var(--sleeve-accent)}
+.release-pair .pair-deck{font-size:clamp(16px,2.1vw,23px);font-weight:800;color:var(--cream)}
+.release-pair .pair-buy{margin:13px 0 0;padding:10px 0 0;border-top:1px solid var(--line);display:flex;gap:6px;flex-wrap:wrap}
+.release-pair .pair-buy-title,.release-pair .pair-buy small{display:block;width:100%;color:var(--muted);font:.72rem/1.2 var(--mono)}
+.release-pair .pair-buy-pending{min-height:33px;padding:6px 7px;border:1px dashed var(--line);color:var(--muted);font:.75rem/1.2 var(--mono);box-sizing:border-box}
+@media(max-width:650px){.release-pair .pair-sleeves{max-width:400px;margin-bottom:19px}.release-pair .pair-story h3{margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){.release-pair .pair-cover,.release-pair .pair-cover .pair-shadow{transition:none}}
