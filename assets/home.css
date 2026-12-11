@@ -30,3 +30,7 @@
 
 /* Separate adjacent experiments without changing the release cards. */
 #experiments .music-feature+.music-feature{margin-top:40px;padding-top:40px;border-top:1px solid var(--line)}
+
+/* Each feature keeps its own cover and space in the release stack. */
+#releases .music-feature+.music-feature{margin-top:40px;padding-top:40px;border-top:1px solid var(--line)}
+.release-afterglow .feature-art img{object-fit:contain}
